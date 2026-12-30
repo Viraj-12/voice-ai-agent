@@ -4,11 +4,8 @@ A multi-agent **LangGraph + LangChain + RAG** system that simulates outbound con
 
 ---
 
-## Submission Deliverables
+## Deliverables & Documentation
 
-- **3-Minute Demo Video:** `<PASTE_DEMO_VIDEO_LINK_HERE>`
-- **LangSmith Successful Trace:** `<PASTE_SUCCESS_TRACE_LINK_HERE>`
-- **LangSmith Failed Trace:** `<PASTE_FAILED_TRACE_LINK_HERE>`
 - **Flow Diagram:** [docs/flow_diagram.md](docs/flow_diagram.md)
 - **Integration Design (1-Page):** [docs/integration_design.md](docs/integration_design.md)
 - **8 Test Case Results:** [outputs/test_case_results.md](outputs/test_case_results.md)
