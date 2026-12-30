@@ -4,6 +4,18 @@ A multi-agent **LangGraph + LangChain + RAG** system that simulates outbound con
 
 ---
 
+## Submission Deliverables
+
+- **3-Minute Demo Video:** `<PASTE_DEMO_VIDEO_LINK_HERE>`
+- **LangSmith Successful Trace:** `<PASTE_SUCCESS_TRACE_LINK_HERE>`
+- **LangSmith Failed Trace:** `<PASTE_FAILED_TRACE_LINK_HERE>`
+- **Flow Diagram:** [docs/flow_diagram.md](docs/flow_diagram.md)
+- **Integration Design (1-Page):** [docs/integration_design.md](docs/integration_design.md)
+- **8 Test Case Results:** [outputs/test_case_results.md](outputs/test_case_results.md)
+- **Fine-Tuning Samples (10 JSONL):** [backend/data/fine_tuning_samples.jsonl](backend/data/fine_tuning_samples.jsonl)
+
+---
+
 ## Project Structure
 
 - `backend/` — FastAPI server, LangGraph multi-agent workflow, RAG pipeline, PostgreSQL & MongoDB layers, mock data, SQL schemas, and test-case runner.
@@ -18,10 +30,11 @@ A multi-agent **LangGraph + LangChain + RAG** system that simulates outbound con
 1. **Clone / open the project** (`D:\Assignment\voice-ai-agent`).
 2. **Create a Python virtual environment and install dependencies:**
    ```powershell
-   cd D:\Assignment\voice-ai-agent
+   git clone https://github.com/Viraj-12/voice-ai-agent.git
+   cd voice-ai-agent
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
-   pip install -r backend\requirements.txt
+   python -m pip install -r backend\requirements.txt
    ```
 3. **Configure environment variables:**
    Copy `.env.example` to `.env` and fill in your free keys:
@@ -43,7 +56,7 @@ A multi-agent **LangGraph + LangChain + RAG** system that simulates outbound con
    Results are saved to `outputs/test_case_results.md`.
 6. **Launch the Web Dashboard (for the 3-minute demo):**
    ```powershell
-   uvicorn backend.api:app --reload
+   python -m uvicorn backend.api:app --reload
    ```
    Open `http://127.0.0.1:8000` in your browser.
 
