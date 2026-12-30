@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice AI Agent — Home Appliance Repair</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Voice AI Agent Dashboard</h1>
+      <p class="subtitle">LangGraph + LangChain + Gemini + RAG + PostgreSQL &amp; MongoDB</p>
+    </div>
+    <div id="health-badges" class="badges">Loading status...</div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-header">
+        <h2>1. Interactive Call Simulator (Hindi / English)</h2>
+      </div>
+      <div class="form-grid">
+        <label>Customer Name
+          <input id="sim-name" type="text" value="Ananya Sharma" />
+        </label>
+        <label>Appliance
+          <select id="sim-appliance">
+            <option>Split AC</option>
+            <option>Washing Machine</option>
+            <option>Refrigerator</option>
+            <option>Geyser</option>
+            <option>LED TV</option>
+            <option>RO Water Purifier</option>
+          </select>
+        </label>
+        <label>Booked Slot
+          <select id="sim-slot">
+            <option>09:00-11:00</option>
+            <option>11:00-13:00</option>
+            <option>14:00-16:00</option>
+            <option>16:00-18:00</option>
+          </select>
+        </label>
+        <label>DTMF Key Pressed
+          <select id="sim-key">
+            <option value="1">1 (Confirm)</option>
+            <option value="2">2 (Cancel)</option>
+            <option value="3">3 (Reschedule)</option>
+            <option value="7">7 (Wrong Key)</option>
+            <option value="NO_ANSWER">No Answer</option>
+          </select>
+        </label>
+      </div>
+      <label class="full-width">Customer Reply (Hindi, Hinglish, or English)
+        <textarea id="sim-reply" rows="2">AC cooling nahi kar raha hai, near City Mall gate 2, subah 9 se 11 baje theek rahega.</textarea>
+      </label>
+      <div class="actions">
+        <button id="btn-sim" class="btn primary">Simulate Call</button>
+      </div>
+      <pre id="sim-output" class="output hidden"></pre>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>2. Run Full 10-Visit + 4-Waitlist Batch</h2>
+        <button id="btn-batch" class="btn primary">Run Batch &amp; Build Schedule</button>
+      </div>
+      <div id="batch-output"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>3. Run All 8 Assignment Test Cases</h2>
+        <button id="btn-tests" class="btn secondary">Run 8 Test Cases</button>
+      </div>
+      <div id="tests-output"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
